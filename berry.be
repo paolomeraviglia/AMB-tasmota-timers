@@ -1,8 +1,6 @@
 # Berry code starts here 
 var status = 0
-if 1796511600 <= tasmota.rtc("utc") status = 1 end
-if 1796571900 <= tasmota.rtc("utc") status = 0 end
-if 1796589900 <= tasmota.rtc("utc") status = 1 end
+if 1796598000 <= tasmota.rtc("utc") status = 1 end
 if 1796618700 <= tasmota.rtc("utc") status = 0 end
 if 1796641200 <= tasmota.rtc("utc") status = 1 end
 if 1796658300 <= tasmota.rtc("utc") status = 0 end
