@@ -5,4 +5,8 @@ if 1797397200 <= tasmota.rtc("utc") status = 0 end
 if 1797420600 <= tasmota.rtc("utc") status = 1 end
 if 1797437700 <= tasmota.rtc("utc") status = 0 end
 if 1797457500 <= tasmota.rtc("utc") status = 1 end
+if 1797485400 <= tasmota.rtc("utc") status = 0 end
+if 1797514200 <= tasmota.rtc("utc") status = 1 end
+if 1797525900 <= tasmota.rtc("utc") status = 0 end
+if 1797541200 <= tasmota.rtc("utc") status = 1 end
 if status == 0 tasmota.cmd("Power1 0") else tasmota.cmd("Power1 1") end
