@@ -1,1 +1,1 @@
-{"events": [{"time": 1798239600, "state": "Low_Fare"}, {"time": 1798250400, "state": "High_Fare"}, {"time": 1798282800, "state": "Low_Fare"}, {"time": 1798311600, "state": "High_Fare"}, {"time": 1798322400, "state": "Low_Fare"}]}
+{"events": [{"time": 1798239600, "state": "Low_Fare"}, {"time": 1798250400, "state": "High_Fare"}, {"time": 1798282800, "state": "Low_Fare"}, {"time": 1798311600, "state": "High_Fare"}, {"time": 1798322400, "state": "Low_Fare"}, {"time": 1798359300, "state": "High_Fare"}, {"time": 1798380000, "state": "Low_Fare"}]}
